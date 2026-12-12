@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:50:19.678393+00:00",
+  "updatedAt": "2026-12-12T14:50:03.315056+00:00",
   "source": "github-actions-local-sync",
   "lotteries": {
     "ssq": {
@@ -904,9 +904,9 @@
     "ssq": "HTTP Error 403: Forbidden",
     "fc3d": "HTTP Error 403: Forbidden",
     "qlc": "HTTP Error 403: Forbidden",
-    "dlt": "HTTP Error 567: Unknown Status",
-    "qxc": "HTTP Error 567: Unknown Status",
-    "pl3": "HTTP Error 567: Unknown Status",
-    "pl5": "HTTP Error 567: Unknown Status"
+    "dlt": "<urlopen error timed out>",
+    "qxc": "<urlopen error timed out>",
+    "pl3": "<urlopen error timed out>",
+    "pl5": "<urlopen error timed out>"
   }
 }
